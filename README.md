@@ -21,15 +21,9 @@
 </p>
 
 <br><br>
-
-<br><br>
-
 <p align="center">
  Меня звать Артём, учу программирование.
 </p>
-
-<br><br>
-
 
 <p align="center">
   <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-45429A?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord" height="35"></a>
