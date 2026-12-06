@@ -11,7 +11,7 @@
 <br><br>
 
 <p align="center">
-  <img src="assets/turn-anime.gif" width="200" alt="gif1">
+  <img src="assets/turn-anime.gif" width="300" alt="gif1">
 </p>
 
 <br>
@@ -21,6 +21,13 @@
 </p>
 
 <br><br>
+
+<br><br>
+
+<kbd>Меня звать Артём</kbd>
+
+<br><br>
+
 
 <p align="center">
   <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-45429A?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord" height="35"></a>
