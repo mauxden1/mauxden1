@@ -11,7 +11,7 @@
 <br><br>
 
 <p align="center">
-  <img src="assets/turn-anime.gif" width="147" alt="gif1">
+  <img src="assets/turn-anime.gif" width="200" alt="gif1">
 </p>
 
 <br>
